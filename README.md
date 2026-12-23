@@ -72,6 +72,7 @@ Alphas, betas, playtests and announced projects. Statuses change fast, so [send 
 - [Eternal Tombs](https://store.steampowered.com/app/1668340) - Solo-developed MMORPG, formerly War of Dragnorox, with action combat, raids and GM-run live events. `Playtest` `PC`
 - [Fractured: Conquest](https://fracturedconquest.com/) - Faction-driven sandbox MMO succeeding Fractured Online, tested in scheduled time-limited playtests. `Playtest` `PC`
 - [Persist Online](https://store.steampowered.com/app/2082980) - Free-to-play PvPvE zombie survival MMORPG on persistent servers, from Tibia developer CipSoft. `Alpha` `PC` `Mac` `Linux`
+- [Spirit World](https://spiritworld.io/) - Free-to-play action-combat MMORPG where crafting is actual gameplay, fish are caught in turn-based battles, and dungeons are rogue-like runs. `Alpha` `Browser` `PC` `Mac` `Linux`
 - [Scars of Honor](https://store.steampowered.com/app/4253010) - Free-to-play two-faction fantasy MMORPG with skill-based combat and cosmetic-only purchases. `In Development` `PC`
 - [Torebia: Island Odyssey](https://store.steampowered.com/app/3768880) - Classless sandbox MMORPG inspired by Ragnarok Online, set across islands with open item trading. `Playtest` `PC`
 
